@@ -1,0 +1,365 @@
+.showcase{
+    position: relative;
+    height: 100vh;
+    background: rgb(35, 35, 70);
+    display: flex;
+	 flex-direction: column;
+    justify-content: center; 
+    align-items: center;
+	 padding: 20px 30px
+	
+}
+
+.showcase-text{
+    z-index: 1;
+}
+.showcase-text .beast{
+    font-size: 80px;
+    color: rgb(0, 208, 255);
+    font-weight: 1000;
+    letter-spacing: 1px;
+    animation-name: move;
+    animation-duration: 1s;
+	 position: relative;
+}
+.showcase-text .tick{
+    font-size: 80px;
+    color: white;
+    font-weight: 1000;
+    letter-spacing: 1px;
+    line-height: 60px;
+    animation-name: move;
+    animation-duration: 2s;
+	 position: relative
+}
+
+.desc-header{
+    width: 100%;
+    margin-top: 15px;
+    font-size: 25px;
+    color: white;
+    animation-name: move;
+    animation-duration: 3s;
+	 position: relative
+}
+.slider{
+	 position: absolute;
+	 left: 0;
+	 right: 0;
+	 height: 100%;
+	 width:100%;
+	 overflow: hidden;
+}
+.slider .list{
+	width: 100%;
+	height: 100%
+}
+.slider .item{
+	width: 100%;
+	height: 100%;
+	animation-name: opacity;
+	animation-opacity: 1s;
+	transition: 2s;
+}
+.slider img{
+	height: 100%;
+	width: 100%
+}
+/* .slider{
+	heigth: 100vh;
+	width: 100%;
+	position: relative;
+	top: 0;
+	left: 0;
+	z-index: 1;
+}
+.slider .list{
+	width: 100%;
+	height: 100%;
+}
+.slider .list .item{
+	position: absolute;
+	inset: 0 0 0 0;
+	overflow: hidden;
+}
+
+.slider .list .item img{
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+}*/
+.slider .list .item::after{
+	content: " ";
+	width: 100%;
+	height: 100%;
+	position: absolute;
+	left:0;
+	bottom:0;
+	background-image: linear-gradient(to top, rgb(35, 35, 70) 30%, transparent);
+} 
+
+.about{
+    padding: 30px 20px;
+    margin-bottom: 40px;
+    background: whitesmoke;
+    display: flex;
+    justify-content: center;
+}
+
+.about-p{
+    max-width: 600px;
+    font-size: 30px;
+    font-weight: 500;
+    color: rgb(35, 35, 70); 
+    transform: translateX(-400%);
+    transition: transform 1s ease;
+}
+.p-active{
+    transform: translateX(0);
+}
+
+.tickets{
+    margin-bottom: 40px;
+	overflow:hidden;
+}
+.tickets-container{
+    padding: 0 30px;
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+
+.tickets h5{
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 30px;
+}
+.tickets h5 span{
+    font-weight: 1000;
+    color: rgb(0, 208, 255);
+}
+
+.ticket-content{
+	 
+    height: 150px;
+    width: 400px;
+    display: flex;
+    /* background: rgb(35, 35, 70); */
+    box-shadow: 0px 1px 5px 0px rgb(35, 35, 70);
+    -webkit-box-shadow: 0px 1px 5px 0px rgb(35, 35, 70);
+    -moz-box-shadow: 0px 1px 5px 0px rgb(35, 35, 70);
+	transform: translateX(400%);
+	transition: transform 1s ease;
+}
+.ticket-active{
+	transform: translateX(0)
+}
+.ticket-content .content-image{
+    height: 100%;
+    width: 150px;
+    border-right: 5px solid rgb(0, 208, 255);
+
+}
+.ticket-content img{
+    width: 100%;
+    height: 100%;
+}
+.content-body{
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    flex: 1;
+    margin-right: 5px;
+    border-right: 5px dashed rgb(0, 208, 255);
+}
+
+.content-body h6{
+    font-size: 30px;
+    font-weight: 800;
+    text-align: center;
+}
+
+.ticket-action{
+    margin-top: auto;
+    display: flex;
+    justify-content: center;
+}
+.ticket-action button{
+    padding: none;
+    outline: none;
+    background: none;
+    border: none;
+    font-size: 25px;
+    cursor: pointer;
+}
+.ticket-action button:hover{
+    font-size: 27px;
+
+}
+
+
+.partners{
+    min-height: 500px;
+    background: whitesmoke;
+    padding: 30px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 40px;
+}
+.partners h5{
+    text-align: center;
+    font-size: 50px;
+    margin-bottom: 40px;
+}
+.partners h5 span{
+    font-weight: 1000;
+    color: rgb(0, 208, 255);
+}
+.partners img:hover{
+    background: rgb(186, 183, 183);
+}
+.partners-container{
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    align-items: center;
+}
+.major{
+    max-width: 700px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.partners img{
+    max-width: 340px;
+}
+
+
+.more-beasts{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 40px;
+}
+.more-beasts h5{
+    text-align: center;
+    font-size: 50px;
+    margin-bottom: 40px;
+}
+.more-beasts h5 span{
+    font-weight: 1000;
+    color: rgb(0, 208, 255);
+}
+.beasts-container{
+    max-width: 1000px;
+    display: flex;
+    gap: 30px;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+}
+.beast-content{
+    width: 300px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.beast-content img{
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    margin-bottom: 8px;
+}
+.beast-content p{
+    color: rgb(86, 85, 85);
+    font-size: 15px;
+    margin-bottom: 5px;
+}
+.beast-content h6{
+    font-size: 16px;
+    font-weight: 1000;
+    margin-bottom: 8px;
+}
+.beast-content button{
+    padding: 8px 10px;
+    border-radius: 15px;
+    border: none;
+    background: rgb(0, 208, 255);
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+}
+.beast-content button:hover{
+    font-size: 16px;
+    box-shadow: 0px 1px 5px 0px rgb(1, 185, 226);
+    -webkit-box-shadow: 0px 1px 5px 0px rgb(1, 185, 226);
+    -moz-box-shadow: 0px 1px 5px 0px rgb(1, 185, 226);
+}
+
+@keyframes move{
+    from{
+        transform: translateX(-1000px);
+
+    }
+    to{
+        transform: translateX(0);
+    }
+}
+
+@keyframes textappear{
+    from{
+        opacity: 0;
+        transform: translateY(100px);
+    }
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes opacity{
+	from{
+		opacity: 0;
+	}
+	to{
+		opacity: 1;
+	}
+}
+
+@media (max-width: 444px){
+	.showcase-text .beast{
+	    font-size: 65px;
+	}
+	.showcase-text .tick{
+	    font-size: 65px;
+	}
+	
+	.desc-header{
+	    font-size: 22px;
+	}
+	.about-p{
+	    font-size: 27px;
+	}
+	.content-body h6{
+	    font-size: 25px;
+	}
+
+	
+
+	.ticket-action button{
+	    font-size: 20px;
+	}
+
+	.partners h5{
+    font-size: 40px;
+}
+	.more-beasts h5{
+	    font-size: 40px;
+	}
+}
